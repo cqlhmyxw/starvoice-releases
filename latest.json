@@ -1,8 +1,8 @@
 {
-  "version_code": 5,
-  "version_name": "1.4.1",
-  "download_url": "https://github.com/cqlhmyxw/starvoice-releases/raw/main/StarVoice-Huawei-Android-v1.4.1.apk",
-  "ios_ipa_url": "https://github.com/cqlhmyxw/starvoice-releases/raw/main/StarVoice-iOS-v4.2.0-unsigned.ipa",
-  "windows_zip_url": "https://github.com/cqlhmyxw/starvoice-releases/raw/main/StarVoice-Windows-Client-Latest.zip",
-  "notes": "修复华为5G断连、纯净双索引雾凇拼音、App内自动更新与手机5G中转同步"
+  "version_code": 50000,
+  "version_name": "5.0.0",
+  "download_url": "https://raw.githubusercontent.com/cqlhmyxw/starvoice-releases/main/StarVoice-Huawei-Android-v5.0.0.apk",
+  "ios_ipa_url": "https://raw.githubusercontent.com/cqlhmyxw/starvoice-releases/main/StarVoice-iOS-v4.2.0-unsigned.ipa",
+  "windows_zip_url": "https://raw.githubusercontent.com/cqlhmyxw/starvoice-releases/main/StarVoice-Windows-Client-Latest.zip",
+  "notes": "升级至5.0.0：修复华为5G断连、纯净双索引雾凇拼音、App内自动更新与手机5G中转同步"
 }
